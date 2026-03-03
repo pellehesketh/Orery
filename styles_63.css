@@ -1,0 +1,15 @@
+.container {
+  display: flex; /* put canvas + mode-controls side by side */
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+canvas {
+  border: 1px solid black;
+}
+
+.controls {
+  margin-top: 1rem; /* keep clear + color dropdowns below */
+  display: flex;
+  gap: 0.5rem;
+}

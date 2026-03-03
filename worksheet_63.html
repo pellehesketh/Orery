@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Page</title>
+    <link rel="stylesheet" href="styles_63.css" />
+    <script type="text/javascript" src="MV.js"></script>
+    <script type="text/javascript" src="genmipmap.js"></script>
+    <script type="module" src="worksheet_63.js"></script>
+    <script type="text/javascript" src="worksheet_63_notes.js"></script>
+    <script id="wgsl" type="x-shader" src="worksheet_63.wgsl"></script>
+    <style>
+      body {
+        margin: 0;
+        padding: 12px;
+        box-sizing: border-box;
+      }
+
+      .canvas-row {
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+        align-items: flex-start;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      .main-content {
+        flex: 2 1 0;
+        min-width: 400px;
+      }
+
+      .canvas-right {
+        flex: 1 1 0;
+        min-width: 200px;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas-row">
+      <div class="main-content">
+        <div class="container">
+          <canvas id="my-canvas" width="720" height="720">
+            Please use a browser that supports HTML5 canvas.
+          </canvas>
+        </div>
+        <div class="controls">
+          <button id="ToggleOrbit">Toggle Orbit</button>
+          <button id="ToggleHome">Home</button>
+          <button id="Sun">Sun</button>
+          <button id="Black_WhiteCanvas">Black/White canvas</button>
+        </div>
+      </div>
+
+      <canvas
+        id="notes-canvas"
+        class="canvas-right"
+        width="512"
+        height="1536"
+        aria-label="Notes canvas"
+      >
+        Please use a browser that supports HTML5 canvas.
+      </canvas>
+    </div>
+  </body>
+</html>
